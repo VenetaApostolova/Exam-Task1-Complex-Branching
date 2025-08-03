@@ -1,1 +1,1 @@
-Add cart component
+Initial main content
